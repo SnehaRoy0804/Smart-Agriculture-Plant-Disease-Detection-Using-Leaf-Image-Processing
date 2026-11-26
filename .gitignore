@@ -1,0 +1,34 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Python environment variables
+.env
+
+# Generated files
+*.log
+*.tmp
+
+# Dataset and temporary data
+data/
+dataset/
+datasets/
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+*.keras
+
+# Operating system files
+.DS_Store
+Thumbs.db
