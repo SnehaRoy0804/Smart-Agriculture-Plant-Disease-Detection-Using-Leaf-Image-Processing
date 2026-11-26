@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+opencv-python-headless
+Pillow
+tqdm
+datasets
+scikit-image
+scikit-learn
