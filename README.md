@@ -75,8 +75,7 @@ The Random Forest model achieved higher test accuracy in this experiment.
 
 ## 📁 Project Files
 
-- **Final_Image_Processing_Project.ipynb** – Complete project notebook containing image preprocessing, segmentation, feature extraction, model training and evaluation.
-- **Project_Report.pdf** – Project report and documentation.
+- **Plant_Disease_Detection.ipynb** – Complete project notebook containing image preprocessing, segmentation, feature extraction, model training and evaluation.
 
 ## ▶️ How to Run the Project
 
